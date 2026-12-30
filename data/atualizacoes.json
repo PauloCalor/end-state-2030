@@ -1,0 +1,12 @@
+[
+  {
+    "mes": "Dez/2026 — baseline (29/12)",
+    "data": "Edição inicial · 29 de dezembro de 2026",
+    "pib_2036": "1,31x",
+    "desemprego_eua_2030": "6,2%",
+    "prob_tese": "0,0%",
+    "marcadores": "Horizonte do METR em ~4 horas; ~7 mil humanoides instalados em 2025 (IFR); desemprego americano em 4,0% (nov/2026); nenhum país do G7 com transferência universal em lei. Nenhum marcador confirmado.",
+    "rota": "Nenhuma mudança de rota: esta é a primeira leitura. Cenários A/B/C/D em 35/40/22/3%.",
+    "fontes": "Documento de 23 páginas, relatório do GPT (43 páginas), relatório do Claude e código dos modelos."
+  }
+]
