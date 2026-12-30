@@ -56,7 +56,7 @@ st.markdown(CSS, unsafe_allow_html=True)
 # --------------------------------------------------------------------------- dados
 KPI = [
     ("77,8% a.a.", "é o crescimento que a tese exige por quatro anos seguidos. O mundo cresceu ~3% ao ano entre 2000 e 2025."),
-    ("67x", "o maior acréscimo anual de eletricidade já registrado, necessário a cada ano, por quatro anos, para 10x de PIB."),
+    ("67x", "o maior acréscimo anual de eletricidade fora de anos de rebote pós-recessão (cerca de 1.100 TWh em 2024), necessário a cada ano, por quatro anos, para 10x de PIB."),
     ("19%", "é o gap de emprego dos jovens de 22 a 25 anos em ocupações expostas à IA nos EUA. É o sinal real que já existe."),
     ("1,31x", "é o PIB mundial projetado para 2036 (faixa 1,14 a 1,54), não 10x em 2030."),
     ("0,0%", "é a probabilidade simulada de a tese completa se cumprir (40 mil simulações)."),
@@ -381,7 +381,7 @@ with tabs[2]:
     st.markdown(
         "Dez vezes mais PIB, mantida a intensidade energética, exige dez vezes mais eletricidade: cerca de **297 mil TWh por ano** "
         "contra os 29,7 mil TWh de 2025. Isso significa adicionar 66,8 mil TWh por ano durante quatro anos, cerca de **67 vezes "
-        "o maior acréscimo anual já registrado**. Mesmo com uma revolução de eficiência, a ordem de grandeza não muda — e o setor "
+        "o maior acréscimo anual já registrado fora de anos de rebote pós-recessão (cerca de 1.100 TWh em 2024)**. Mesmo com uma revolução de eficiência, a ordem de grandeza não muda — e o setor "
         "que mais cresce já enfrenta filas de conexão, turbinas com prazo de entrega de anos e restrições locais."
     )
 
